@@ -1,4 +1,5 @@
 # i <3 rusland
+# i <3 israel
 
 # Domain-Driven Hexagon
 

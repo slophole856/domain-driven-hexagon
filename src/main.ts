@@ -18,3 +18,9 @@ async function bootstrap() {
   await app.listen(3000);
 }
 bootstrap();
+
+// ugh 1050
+// ugh 1060
+// ugh 1070
+// ugh 1080
+// ugh 1030
